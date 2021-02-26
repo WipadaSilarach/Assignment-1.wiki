@@ -27,3 +27,12 @@ step8 ทำการดาวน์โหลด plugin ของ robotframework
 
 step9 ทำการทดสอบไฟล์ robotframework  
 [[https://github.com/WipadaSilarach/Assignment-1/blob/master/image_jenkins/Step9_Testrobotframework.PNG|width=500px]]
+
+
+step10 ทำการทดสอบไฟล์ robotframework     
+[[https://github.com/WipadaSilarach/Assignment-1/blob/master/image_jenkins/Step10_TestPython.PNG|width=500px]]
+
+
+step11 ทำการทดสอบไฟล์ robotframework     
+[[https://github.com/WipadaSilarach/Assignment-1/blob/master/image_jenkins/Step11_%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%94%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B9%84%E0%B8%9E%E0%B8%97%E0%B8%AD%E0%B8%99.PNG|width=500px]]
+
